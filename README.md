@@ -1,12 +1,16 @@
 # xmas_snowman ⛄
 
+![Snöflingor som blir snögubbar](preview.gif)
+
+**[Testa den här](https://caticorn003.github.io/xmas_snowman/)**
+
 En liten interaktiv snöanimation. Dra musen genom snön så rullas flingorna ihop till snöbollar, som sedan blir snögubbar.
 
 Ren JavaScript och `<canvas>`, inga beroenden.
 
 ## Testa
 
-Ladda ner `index.html` och öppna filen i webbläsaren.
+Öppna länken ovan, eller ladda ner `index.html` och öppna filen i webbläsaren.
 
 ## Anpassa
 
